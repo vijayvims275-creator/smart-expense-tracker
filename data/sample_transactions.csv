@@ -1,6 +1,78 @@
-id,date,type,category,amount,description
-1,2026-04-02,Income,Salary,32000,Monthly salary
-2,2026-04-03,Expense,Food,450,Groceries
-3,2026-04-05,Expense,Travel,600,Bus pass
-4,2026-04-10,Expense,Bills,1200,Internet bill
-5,2026-05-01,Income,Freelance,5000,Design work
+ID,Date,Type,Category,Amount,Description
+8,2026-12-09,Expense,food,150.0,lunch
+9,2026-12-10,Income,work,100000.0,
+10,2026-12-10,Income,work,100000.0,
+11,2026-12-10,Income,work,100000.0,kgvf
+12,2026-12-10,Income,work,100000.0,kgvf
+13,2026-12-10,Income,work,10000.0,kgvf
+14,2026-12-10,Income,work,10000.0,kgvf
+15,2026-12-10,Income,work,10000.0,kgvf
+16,2026-12-10,Income,work,10000.0,kgvf
+17,2026-12-10,Income,work,10000.0,kgvf
+18,2026-12-10,Income,work,10000.0,kgvf
+19,2026-12-10,Expense,dress,10000.0,kgvf
+20,2026-12-10,Expense,dress,10000.0,kgvf
+22,2026-12-10,Expense,dress,10000.0,pol
+23,2026-12-10,Expense,dress,10000.0,pol
+24,2026-12-10,Expense,dress,10000.0,pol
+25,2026-12-10,Expense,dress,10000.0,dress
+26,2026-01-01,Income,Salary,25000.0,Sample data: Monthly income
+27,2026-01-03,Income,Freelance,30000.0,Sample data: Monthly income
+28,2026-01-05,Expense,Food,350.0,Sample data: Monthly groceries
+29,2026-01-07,Expense,Travel,425.0,Sample data: Restaurant expenses
+30,2026-01-09,Expense,Shopping,500.0,Sample data: Bus and fuel expenses
+31,2026-01-11,Expense,Bills,575.0,Sample data: Online shopping
+32,2026-01-13,Expense,Education,650.0,Sample data: Electricity bill
+33,2026-01-15,Expense,Health,725.0,Sample data: College expenses
+34,2026-01-17,Expense,Entertainment,800.0,Sample data: Medical expenses
+35,2026-01-19,Expense,Groceries,875.0,Sample data: Movie and entertainment
+36,2026-01-31,Income,Salary,26000.0,Sample data: Monthly income
+37,2026-02-02,Income,Freelance,31000.0,Sample data: Monthly income
+38,2026-02-04,Expense,Food,450.0,Sample data: Monthly groceries
+39,2026-02-06,Expense,Travel,525.0,Sample data: Restaurant expenses
+40,2026-02-08,Expense,Shopping,600.0,Sample data: Bus and fuel expenses
+41,2026-02-10,Expense,Bills,675.0,Sample data: Online shopping
+42,2026-02-12,Expense,Education,750.0,Sample data: Electricity bill
+43,2026-02-14,Expense,Health,825.0,Sample data: College expenses
+44,2026-02-16,Expense,Entertainment,900.0,Sample data: Medical expenses
+45,2026-02-18,Expense,Groceries,975.0,Sample data: Movie and entertainment
+46,2026-03-02,Income,Salary,27000.0,Sample data: Monthly income
+47,2026-03-04,Income,Freelance,32000.0,Sample data: Monthly income
+48,2026-03-06,Expense,Food,550.0,Sample data: Monthly groceries
+49,2026-03-08,Expense,Travel,625.0,Sample data: Restaurant expenses
+50,2026-03-10,Expense,Shopping,700.0,Sample data: Bus and fuel expenses
+51,2026-03-12,Expense,Bills,775.0,Sample data: Online shopping
+52,2026-03-14,Expense,Education,850.0,Sample data: Electricity bill
+53,2026-03-16,Expense,Health,925.0,Sample data: College expenses
+54,2026-03-18,Expense,Entertainment,1000.0,Sample data: Medical expenses
+55,2026-03-20,Expense,Groceries,1075.0,Sample data: Movie and entertainment
+56,2026-04-01,Income,Salary,28000.0,Sample data: Monthly income
+57,2026-04-03,Income,Freelance,33000.0,Sample data: Monthly income
+58,2026-04-05,Expense,Food,650.0,Sample data: Monthly groceries
+59,2026-04-07,Expense,Travel,725.0,Sample data: Restaurant expenses
+60,2026-04-09,Expense,Shopping,800.0,Sample data: Bus and fuel expenses
+61,2026-04-11,Expense,Bills,875.0,Sample data: Online shopping
+62,2026-04-13,Expense,Education,950.0,Sample data: Electricity bill
+63,2026-04-15,Expense,Health,1025.0,Sample data: College expenses
+64,2026-04-17,Expense,Entertainment,1100.0,Sample data: Medical expenses
+65,2026-04-19,Expense,Groceries,1175.0,Sample data: Movie and entertainment
+66,2026-05-01,Income,Salary,29000.0,Sample data: Monthly income
+67,2026-05-03,Income,Freelance,34000.0,Sample data: Monthly income
+68,2026-05-05,Expense,Food,750.0,Sample data: Monthly groceries
+69,2026-05-07,Expense,Travel,825.0,Sample data: Restaurant expenses
+70,2026-05-09,Expense,Shopping,900.0,Sample data: Bus and fuel expenses
+71,2026-05-11,Expense,Bills,975.0,Sample data: Online shopping
+72,2026-05-13,Expense,Education,1050.0,Sample data: Electricity bill
+73,2026-05-15,Expense,Health,1125.0,Sample data: College expenses
+74,2026-05-17,Expense,Entertainment,1200.0,Sample data: Medical expenses
+75,2026-05-19,Expense,Groceries,1275.0,Sample data: Movie and entertainment
+76,2026-05-31,Income,Salary,30000.0,Sample data: Monthly income
+77,2026-06-02,Income,Freelance,35000.0,Sample data: Monthly income
+78,2026-06-04,Expense,Food,850.0,Sample data: Monthly groceries
+79,2026-06-06,Expense,Travel,925.0, Restaurant expenses
+80,2026-06-08,Expense,Shopping,1000.0, Bus and fuel expenses
+81,2026-06-10,Expense,Bills,1075.0, Online shopping
+82,2026-06-12,Expense,Education,1150.0, Electricity bill
+83,2026-06-14,Expense,Health,1225.0, College expenses
+84,2026-06-16,Expense,Entertainment,1300.0, Medical expenses
+85,2026-06-18,Expense,Groceries,1375.0, Movie and entertainment
