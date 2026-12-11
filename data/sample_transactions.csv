@@ -1,0 +1,6 @@
+id,date,type,category,amount,description
+1,2026-04-02,Income,Salary,32000,Monthly salary
+2,2026-04-03,Expense,Food,450,Groceries
+3,2026-04-05,Expense,Travel,600,Bus pass
+4,2026-04-10,Expense,Bills,1200,Internet bill
+5,2026-05-01,Income,Freelance,5000,Design work
